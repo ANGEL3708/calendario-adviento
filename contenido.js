@@ -34,7 +34,7 @@ window.ESPECIALES = {
    audio    -> "media/1.mp3"
 */
 window.DIAS = {
-  1: { titulo: "Día 1", mensaje: "Escribe aquí tu mensaje del día 1", imagen: "", video: "", youtube: "", audio: "" },
+  1: { titulo: "Día 1", mensaje: "Escribe aquí tu mensaje del día 1", imagen: "Gemini_Generated_Image_go8zokgo8zokgo8z.png", video: "", youtube: "", audio: "" },
   2: { titulo: "Día 2", mensaje: "Escribe aquí tu mensaje del día 2", imagen: "", video: "", youtube: "", audio: "" },
   3: { titulo: "Día 3", mensaje: "Escribe aquí tu mensaje del día 3", imagen: "", video: "", youtube: "", audio: "" },
   4: { titulo: "Día 4", mensaje: "Escribe aquí tu mensaje del día 4", imagen: "", video: "", youtube: "", audio: "" },
