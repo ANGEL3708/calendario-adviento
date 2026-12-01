@@ -68,4 +68,8 @@ img,video,iframe{display:block;width:100%;border-radius:8px;margin:0 0 16px;bord
 iframe{aspect-ratio:16/9}
 audio{width:100%;margin:0 0 16px}
 .mensaje{white-space:pre-line;line-height:1.6;font-size:1.1rem;margin:0;text-align:left;max-width:60ch;margin-inline:auto}
+.pestanas{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+.pestana{background:transparent;color:var(--nieve);border:2px solid #24493e;border-radius:999px;padding:8px 22px;font:inherit;font-weight:700;cursor:pointer}
+.pestana.activa{background:var(--baya);border-color:var(--laton)}
+.pestana:focus-visible{outline:3px solid var(--laton);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.libre,.llama{animation:none}.dia{transition:none}}

@@ -79,18 +79,33 @@
     cont.appendChild(b);
   }
 
+  function contenidoDe(x, d, dest) {
+    if (x.imagen) { var i = el("img"); i.src = x.imagen; i.alt = x.titulo || ("Día " + d); dest.appendChild(i); }
+    if (x.video) { var v = el("video"); v.src = x.video; v.controls = true; v.setAttribute("playsinline", ""); dest.appendChild(v); }
+    if (x.youtube) {
+      var f = el("iframe"); f.src = "https://www.youtube.com/embed/" + encodeURIComponent(x.youtube);
+      f.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true; dest.appendChild(f);
+    }
+    if (x.audio) { var a = el("audio"); a.src = x.audio; a.controls = true; dest.appendChild(a); }
+    if (x.mensaje) dest.appendChild(el("p", "mensaje", x.mensaje));
+  }
+
   function pantallaRegalo(d) {
     var x = D[d] || {};
     cont.textContent = "";
     if (x.titulo) cont.appendChild(el("h2", "", x.titulo));
-    if (x.imagen) { var i = el("img"); i.src = x.imagen; i.alt = x.titulo || ("Día " + d); cont.appendChild(i); }
-    if (x.video) { var v = el("video"); v.src = x.video; v.controls = true; v.setAttribute("playsinline", ""); cont.appendChild(v); }
-    if (x.youtube) {
-      var f = el("iframe"); f.src = "https://www.youtube.com/embed/" + encodeURIComponent(x.youtube);
-      f.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true; cont.appendChild(f);
-    }
-    if (x.audio) { var a = el("audio"); a.src = x.audio; a.controls = true; cont.appendChild(a); }
-    if (x.mensaje) cont.appendChild(el("p", "mensaje", x.mensaje));
+    if (x.pestanas && x.pestanas.length) {
+      var barra = el("div", "pestanas"), cuerpo = el("div", "cuerpo"), tabs = [];
+      x.pestanas.forEach(function (p, i) {
+        var t = el("button", "pestana", p.nombre || ("Parte " + (i + 1)));
+        t.addEventListener("click", function () {
+          tabs.forEach(function (o) { o.classList.remove("activa"); });
+          t.classList.add("activa"); cuerpo.textContent = ""; contenidoDe(p, d, cuerpo);
+        });
+        tabs.push(t); barra.appendChild(t);
+      });
+      cont.appendChild(barra); cont.appendChild(cuerpo); tabs[0].click();
+    } else { contenidoDe(x, d, cont); }
   }
 
   function pantallaCuenta(d) {
