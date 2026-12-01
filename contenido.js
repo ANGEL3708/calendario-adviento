@@ -8,7 +8,7 @@ window.CONFIG = {
   subtitulo: "Un regalo cada día de diciembre",
   anio: 2026,
   mes: 12,              // 12 = diciembre (31 días)
-  fechaPrueba: null     // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
+  fechaPrueba: "2026-12-15T10:00:00"    // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
 };
 
 /* Días especiales con decoración propia. Puedes cambiarlos o agregar más.
