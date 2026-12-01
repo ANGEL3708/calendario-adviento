@@ -1,0 +1,68 @@
+/* ============================================================
+   AQUÍ EDITAS TODO. Solo cambia textos y nombres de archivo.
+   Guarda tus fotos/videos/audios en la carpeta "media".
+   ============================================================ */
+
+window.CONFIG = {
+  titulo: "Calendario de Adviento",
+  subtitulo: "Un regalo cada día de diciembre",
+  anio: 2026,
+  mes: 12,              // 12 = diciembre (31 días)
+  fechaPrueba: null     // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
+};
+
+/* Días especiales con decoración propia. Puedes cambiarlos o agregar más.
+   tipo: velas | navidad | nochebuena | fin | novena | inocentes | festivo
+   etiqueta: texto corto que aparece en la casilla
+   adorno (opcional): otro emoji para esa casilla */
+window.ESPECIALES = {
+  7:  { tipo: "velas",      etiqueta: "Velitas" },
+  8:  { tipo: "festivo",    etiqueta: "Inmaculada", adorno: "🕊️" },
+  16: { tipo: "novena",     etiqueta: "Novena",     adorno: "📖" },
+  24: { tipo: "nochebuena", etiqueta: "Nochebuena", adorno: "⭐" },
+  25: { tipo: "navidad",    etiqueta: "Navidad",    adorno: "🎄" },
+  28: { tipo: "inocentes",  etiqueta: "Inocentes",  adorno: "🃏" },
+  31: { tipo: "fin",        etiqueta: "Fin de año", adorno: "🎆" }
+};
+
+/* Por cada día puedes usar (todo es opcional, deja "" lo que no uses):
+   titulo   -> título del regalo
+   mensaje  -> texto (los saltos de línea se respetan)
+   imagen   -> "media/1.jpg"
+   video    -> "media/1.mp4"
+   youtube  -> solo el código del video, ej: "dQw4w9WgXcQ"
+   audio    -> "media/1.mp3"
+*/
+window.DIAS = {
+  1: { titulo: "Día 1", mensaje: "Escribe aquí tu mensaje del día 1", imagen: "", video: "", youtube: "", audio: "" },
+  2: { titulo: "Día 2", mensaje: "Escribe aquí tu mensaje del día 2", imagen: "", video: "", youtube: "", audio: "" },
+  3: { titulo: "Día 3", mensaje: "Escribe aquí tu mensaje del día 3", imagen: "", video: "", youtube: "", audio: "" },
+  4: { titulo: "Día 4", mensaje: "Escribe aquí tu mensaje del día 4", imagen: "", video: "", youtube: "", audio: "" },
+  5: { titulo: "Día 5", mensaje: "Escribe aquí tu mensaje del día 5", imagen: "", video: "", youtube: "", audio: "" },
+  6: { titulo: "Día 6", mensaje: "Escribe aquí tu mensaje del día 6", imagen: "", video: "", youtube: "", audio: "" },
+  7: { titulo: "Día 7", mensaje: "Escribe aquí tu mensaje del día 7", imagen: "", video: "", youtube: "", audio: "" },
+  8: { titulo: "Día 8", mensaje: "Escribe aquí tu mensaje del día 8", imagen: "", video: "", youtube: "", audio: "" },
+  9: { titulo: "Día 9", mensaje: "Escribe aquí tu mensaje del día 9", imagen: "", video: "", youtube: "", audio: "" },
+  10: { titulo: "Día 10", mensaje: "Escribe aquí tu mensaje del día 10", imagen: "", video: "", youtube: "", audio: "" },
+  11: { titulo: "Día 11", mensaje: "Escribe aquí tu mensaje del día 11", imagen: "", video: "", youtube: "", audio: "" },
+  12: { titulo: "Día 12", mensaje: "Escribe aquí tu mensaje del día 12", imagen: "", video: "", youtube: "", audio: "" },
+  13: { titulo: "Día 13", mensaje: "Escribe aquí tu mensaje del día 13", imagen: "", video: "", youtube: "", audio: "" },
+  14: { titulo: "Día 14", mensaje: "Escribe aquí tu mensaje del día 14", imagen: "", video: "", youtube: "", audio: "" },
+  15: { titulo: "Día 15", mensaje: "Escribe aquí tu mensaje del día 15", imagen: "", video: "", youtube: "", audio: "" },
+  16: { titulo: "Día 16", mensaje: "Escribe aquí tu mensaje del día 16", imagen: "", video: "", youtube: "", audio: "" },
+  17: { titulo: "Día 17", mensaje: "Escribe aquí tu mensaje del día 17", imagen: "", video: "", youtube: "", audio: "" },
+  18: { titulo: "Día 18", mensaje: "Escribe aquí tu mensaje del día 18", imagen: "", video: "", youtube: "", audio: "" },
+  19: { titulo: "Día 19", mensaje: "Escribe aquí tu mensaje del día 19", imagen: "", video: "", youtube: "", audio: "" },
+  20: { titulo: "Día 20", mensaje: "Escribe aquí tu mensaje del día 20", imagen: "", video: "", youtube: "", audio: "" },
+  21: { titulo: "Día 21", mensaje: "Escribe aquí tu mensaje del día 21", imagen: "", video: "", youtube: "", audio: "" },
+  22: { titulo: "Día 22", mensaje: "Escribe aquí tu mensaje del día 22", imagen: "", video: "", youtube: "", audio: "" },
+  23: { titulo: "Día 23", mensaje: "Escribe aquí tu mensaje del día 23", imagen: "", video: "", youtube: "", audio: "" },
+  24: { titulo: "Día 24", mensaje: "Escribe aquí tu mensaje del día 24", imagen: "", video: "", youtube: "", audio: "" },
+  25: { titulo: "Día 25", mensaje: "Escribe aquí tu mensaje del día 25", imagen: "", video: "", youtube: "", audio: "" },
+  26: { titulo: "Día 26", mensaje: "Escribe aquí tu mensaje del día 26", imagen: "", video: "", youtube: "", audio: "" },
+  27: { titulo: "Día 27", mensaje: "Escribe aquí tu mensaje del día 27", imagen: "", video: "", youtube: "", audio: "" },
+  28: { titulo: "Día 28", mensaje: "Escribe aquí tu mensaje del día 28", imagen: "", video: "", youtube: "", audio: "" },
+  29: { titulo: "Día 29", mensaje: "Escribe aquí tu mensaje del día 29", imagen: "", video: "", youtube: "", audio: "" },
+  30: { titulo: "Día 30", mensaje: "Escribe aquí tu mensaje del día 30", imagen: "", video: "", youtube: "", audio: "" },
+  31: { titulo: "Día 31", mensaje: "Escribe aquí tu mensaje del día 31", imagen: "", video: "", youtube: "", audio: "" }
+};
