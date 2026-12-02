@@ -40,7 +40,7 @@ window.DIAS = {
     { nombre: "Mensaje", mensaje: "Sé que este no es el calendario que esperabas, pero es lo mejor que pude hacer. Este regalo sale desde el interior de mi corazón y espero que te guste. Cada día se va a desbloquear algo nuevo, así que no vas a poder ver lo de los otros días." },
     { nombre: "Cupón", imagen: "media/1.jpg" }
   ] },
-  2: { titulo: "Día 2", mensaje: "Escribe aquí tu mensaje del día 2", imagen: "", video: "", youtube: "", audio: "" },
+  2: { titulo: "Tacones Rojos", mensaje: "Esta canción es para ti. Dale play y escúchala pensando en nosotros.", imagen: "", video: "", youtube: "Qz9gmiLBVFA", audio: "" },
   3: { titulo: "Día 3", mensaje: "Escribe aquí tu mensaje del día 3", imagen: "", video: "", youtube: "", audio: "" },
   4: { titulo: "Día 4", mensaje: "Escribe aquí tu mensaje del día 4", imagen: "", video: "", youtube: "", audio: "" },
   5: { titulo: "Día 5", mensaje: "Escribe aquí tu mensaje del día 5", imagen: "", video: "", youtube: "", audio: "" },
