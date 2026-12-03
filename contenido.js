@@ -41,7 +41,7 @@ window.DIAS = {
     { nombre: "Cupón", imagen: "media/1.jpg" }
   ] },
   2: { titulo: "Tacones Rojos", mensaje: "Esta canción es para ti. Dale play y escúchala pensando en nosotros.", imagen: "", video: "", youtube: "Qz9gmiLBVFA", audio: "" },
-  3: { titulo: "Día 3", mensaje: "Escribe aquí tu mensaje del día 3", imagen: "media/3.jfif", video: "", youtube: "", audio: "" },
+  3: { titulo: "Día 3", mensaje: "Salida de cine, espero nos divirtamos, no sera la unica.", imagen: "media/3.jfif", video: "", youtube: "", audio: "" },
   4: { titulo: "Día 4", mensaje: "Escribe aquí tu mensaje del día 4", imagen: "", video: "", youtube: "", audio: "" },
   5: { titulo: "Día 5", mensaje: "Escribe aquí tu mensaje del día 5", imagen: "", video: "", youtube: "", audio: "" },
   6: { titulo: "Día 6", mensaje: "Escribe aquí tu mensaje del día 6", imagen: "", video: "", youtube: "", audio: "" },
