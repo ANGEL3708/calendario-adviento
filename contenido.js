@@ -42,7 +42,11 @@ window.DIAS = {
   ] },
   2: { titulo: "Tacones Rojos", mensaje: "Esta canción es para ti. Dale play y escúchala pensando en nosotros.", imagen: "", video: "", youtube: "Qz9gmiLBVFA", audio: "" },
   3: { titulo: "Día 3", mensaje: "Salida de cine, espero nos divirtamos, no sera la unica.", imagen: "media/3.jfif", video: "", youtube: "", audio: "" },
-  4: { titulo: "Día 4", mensaje: "Escribe aquí tu mensaje del día 4", imagen: "", video: "", youtube: "", audio: "" },
+  4: { titulo: "Día 4", mensaje: "Para hoy no hay regalo físico, solo este mensaje, pero quiero que cada palabra te abrace tanto como lo haría yo en este momento. A veces nos acostumbramos a pensar que los detalles tienen que venir en una bolsa o envueltos en papel, pero la verdad es que lo más valioso que tengo para darte no se puede comprar en ningún lado: es todo el amor que siento por ti, mi tiempo, mi lealtad y mis ganas de seguir construyendo una vida juntos.
+
+Quiero aprovechar estas líneas para agradecerte por todo lo que eres en mi vida. Gracias por ser mi apoyo en los días pesados, por celebrar conmigo cada logro por pequeño que sea y por regalarme esa paz que solo encuentro cuando estoy contigo. Desde que llegaste, todo tiene un sentido más bonito y cada recuerdo a tu lado se convierte en mi favorito.
+
+No necesito una fecha especial ni un objeto material para recordarte que eres la mujer de mi vida, mi compañera y mi mayor alegría. Hoy mi regalo para ti es la promesa de seguir cuidándote, amándote y eligiéndote todos los días. Te amo muchísimo, mi reina, hoy y siempre.", imagen: "", video: "", youtube: "", audio: "" },
   5: { titulo: "Día 5", mensaje: "Escribe aquí tu mensaje del día 5", imagen: "", video: "", youtube: "", audio: "" },
   6: { titulo: "Día 6", mensaje: "Escribe aquí tu mensaje del día 6", imagen: "", video: "", youtube: "", audio: "" },
   7: { titulo: "Día 7", mensaje: "Escribe aquí tu mensaje del día 7", imagen: "", video: "", youtube: "", audio: "" },
