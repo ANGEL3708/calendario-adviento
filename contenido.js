@@ -60,7 +60,7 @@ window.DIAS = {
     { nombre: "Mis deseos", mensaje: "Mis deseos para nosotros:\n\n1. Que sigamos cuidándonos y eligiéndonos todos los días.\n2. Que el próximo año tenga más momentos juntos y más risas.\n3. Que sigamos construyendo una vida bonita, paso a paso.\n\nAhora te toca a ti: mientras prendes tu velita, pide tus deseos para nosotros y para ti. Cuando quieras, me los cuentas." },
     { nombre: "Tus deseos", mensaje: "Escribe aquí tus deseos para nosotros y para ti. Yo los voy a leer.", formulario: { id: "deseos_dia7", placeholder: "Mis deseos son...", boton: "Enviar mis deseos" } }
   ] },
-  8: { titulo: "Día 8", mensaje: "Escribe aquí tu mensaje del día 8", imagen: "", video: "", youtube: "", audio: "" },
+  8: { titulo: "Día 8", mensaje: "Hoy te escribo esto desde el interior de mi corazón: te amo mucho.\n\nHoy, como sabes, es día de pico y placa, pero voy a hacer lo que más pueda para estar contigo en el día. Espero que no pase nada y podamos vernos y estar un rato lindo juntos.", imagen: "", video: "", youtube: "", audio: "" },
   9: { titulo: "Día 9", mensaje: "Escribe aquí tu mensaje del día 9", imagen: "", video: "", youtube: "", audio: "" },
   10: { titulo: "Día 10", mensaje: "Escribe aquí tu mensaje del día 10", imagen: "", video: "", youtube: "", audio: "" },
   11: { titulo: "Día 11", mensaje: "Escribe aquí tu mensaje del día 11", imagen: "", video: "", youtube: "", audio: "" },
