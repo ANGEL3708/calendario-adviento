@@ -49,7 +49,10 @@ window.DIAS = {
     { nombre: "Cómo redimirlo", mensaje: "ESCRIBE AQUÍ: dónde, cuándo y si vamos juntos o vas tú sola. Por ejemplo: Vamos el sábado a las 3:00 p. m. al Trendy de ____." },
     { nombre: "Canción", youtube: "TuE2OTI_pVQ", mensaje: "Y esta canción es para acompañar el día." }
   ] },
-  6: { titulo: "Día 6", mensaje: "Escribe aquí tu mensaje del día 6", imagen: "", video: "", youtube: "", audio: "" },
+    6: { titulo: "El regalo soy yo", pestanas: [
+    { nombre: "Mensaje", mensaje: "Hoy hace 21 años nací, y quise que el regalo de hoy fuera yo. No hay nada en una bolsa ni envuelto en papel: solo mi tiempo, mi cariño y las ganas de pasar este día contigo.\n\nGracias por ser parte de mi vida. El mejor regalo que tengo es poder compartirla contigo." },
+    { nombre: "Vale por", mensaje: "VALE POR UN DÍA CONMIGO\n\n- Un abrazo largo, de los que no se sueltan.\n- Un plan donde tú escoges todo: la comida, el lugar y la película.\n- Una tarde sin afán, solo tú y yo.\n\nCanjeable cuando tú quieras." }
+  ] },
   7: { titulo: "Día 7", mensaje: "Escribe aquí tu mensaje del día 7", imagen: "", video: "", youtube: "", audio: "" },
   8: { titulo: "Día 8", mensaje: "Escribe aquí tu mensaje del día 8", imagen: "", video: "", youtube: "", audio: "" },
   9: { titulo: "Día 9", mensaje: "Escribe aquí tu mensaje del día 9", imagen: "", video: "", youtube: "", audio: "" },
