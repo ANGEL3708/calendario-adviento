@@ -72,4 +72,8 @@ audio{width:100%;margin:0 0 16px}
 .pestana{background:transparent;color:var(--nieve);border:2px solid #24493e;border-radius:999px;padding:8px 22px;font:inherit;font-weight:700;cursor:pointer}
 .pestana.activa{background:var(--baya);border-color:var(--laton)}
 .pestana:focus-visible{outline:3px solid var(--laton);outline-offset:2px}
+.caja-texto{display:block;width:100%;margin-top:16px;background:var(--noche);color:var(--nieve);border:2px solid #24493e;border-radius:8px;padding:12px;font:inherit;font-size:1rem;resize:vertical}
+.caja-texto:focus{outline:none;border-color:var(--laton)}
+.accion:disabled{opacity:.5;cursor:default}
+.estado{margin:12px 0 0;color:var(--tenue)}
 @media (prefers-reduced-motion:reduce){.libre,.llama{animation:none}.dia{transition:none}}

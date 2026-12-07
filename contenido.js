@@ -8,7 +8,8 @@ window.CONFIG = {
   subtitulo: "Un regalo cada día de diciembre",
   anio: 2026,
   mes: 12,              // 12 = diciembre (31 días)
-  fechaPrueba:  null   // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
+  fechaPrueba: null,    // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
+  web3formsKey: "aef3adc7-b222-44df-875f-4f900a95d5b3"  // Clave de Web3Forms (formulario del día 7)
 };
 
 /* Días especiales con decoración propia. Puedes cambiarlos o agregar más.
@@ -41,19 +42,24 @@ window.DIAS = {
     { nombre: "Cupón", imagen: "media/1.jpg" }
   ] },
   2: { titulo: "Tacones Rojos", mensaje: "Esta canción es para ti. Dale play y escúchala pensando en nosotros.", imagen: "", video: "", youtube: "Qz9gmiLBVFA", audio: "" },
-  3: { titulo: "Día 3", mensaje: "Salida de cine, espero nos divirtamos, no sera la unica.", imagen: "media/3.jfif", video: "", youtube: "", audio: "" },
-    4: { titulo: "Para ti", mensaje: "Para hoy no hay regalo físico, solo este mensaje, pero quiero que cada palabra te abrace tanto como lo haría yo en este momento. A veces nos acostumbramos a pensar que los detalles tienen que venir en una bolsa o envueltos en papel, pero la verdad es que lo más valioso que tengo para darte no se puede comprar en ningún lado: es todo el amor que siento por ti, mi tiempo, mi lealtad y mis ganas de seguir construyendo una vida juntos.\n\nQuiero aprovechar estas líneas para agradecerte por todo lo que eres en mi vida. Gracias por ser mi apoyo en los días pesados, por celebrar conmigo cada logro por pequeño que sea y por regalarme esa paz que solo encuentro cuando estoy contigo. Desde que llegaste, todo tiene un sentido más bonito y cada recuerdo a tu lado se convierte en mi favorito.\n\nNo necesito una fecha especial ni un objeto material para recordarte que eres la mujer de mi vida, mi compañera y mi mayor alegría. Hoy mi regalo para ti es la promesa de seguir cuidándote, amándote y eligiéndote todos los días. Te amo muchísimo, mi reina, hoy y siempre.", imagen: "", video: "", youtube: "", audio: "" },
+  3: { titulo: "Día 3", mensaje: "Escribe aquí tu mensaje del día 3", imagen: "", video: "", youtube: "", audio: "" },
+  4: { titulo: "Para ti", mensaje: "Para hoy no hay regalo físico, solo este mensaje, pero quiero que cada palabra te abrace tanto como lo haría yo en este momento. A veces nos acostumbramos a pensar que los detalles tienen que venir en una bolsa o envueltos en papel, pero la verdad es que lo más valioso que tengo para darte no se puede comprar en ningún lado: es todo el amor que siento por ti, mi tiempo, mi lealtad y mis ganas de seguir construyendo una vida juntos.\n\nQuiero aprovechar estas líneas para agradecerte por todo lo que eres en mi vida. Gracias por ser mi apoyo en los días pesados, por celebrar conmigo cada logro por pequeño que sea y por regalarme esa paz que solo encuentro cuando estoy contigo. Desde que llegaste, todo tiene un sentido más bonito y cada recuerdo a tu lado se convierte en mi favorito.\n\nNo necesito una fecha especial ni un objeto material para recordarte que eres la mujer de mi vida, mi compañera y mi mayor alegría. Hoy mi regalo para ti es la promesa de seguir cuidándote, amándote y eligiéndote todos los días. Te amo muchísimo, mi reina, hoy y siempre.", imagen: "", video: "", youtube: "", audio: "" },
   5: { titulo: "Día 5", pestanas: [
     { nombre: "Mensaje", mensaje: "Hoy ya puedes usar el cupón del día 1. Escoge con calma lo que más te guste, que este regalo es para que lo disfrutes." },
     { nombre: "Cupón", imagen: "media/1.jpg" },
     { nombre: "Cómo redimirlo", mensaje: "ESCRIBE AQUÍ: dónde, cuándo y si vamos juntos o vas tú sola. Por ejemplo: Vamos el sábado a las 3:00 p. m. al Trendy de ____." },
     { nombre: "Canción", youtube: "TuE2OTI_pVQ", mensaje: "Y esta canción es para acompañar el día." }
   ] },
-    6: { titulo: "El regalo soy yo", pestanas: [
+  6: { titulo: "El regalo soy yo", pestanas: [
     { nombre: "Mensaje", mensaje: "Hoy hace 21 años nací, y quise que el regalo de hoy fuera yo. No hay nada en una bolsa ni envuelto en papel: solo mi tiempo, mi cariño y las ganas de pasar este día contigo.\n\nGracias por ser parte de mi vida. El mejor regalo que tengo es poder compartirla contigo." },
     { nombre: "Vale por", mensaje: "VALE POR UN DÍA CONMIGO\n\n- Un abrazo largo, de los que no se sueltan.\n- Un plan donde tú escoges todo: la comida, el lugar y la película.\n- Una tarde sin afán, solo tú y yo.\n\nCanjeable cuando tú quieras." }
   ] },
-  7: { titulo: "Día 7", mensaje: "Escribe aquí tu mensaje del día 7", imagen: "", video: "", youtube: "", audio: "" },
+  7: { titulo: "Día de las Velitas", pestanas: [
+    { nombre: "Velitas juntos", mensaje: "Hoy es noche de velitas y quiero prenderlas contigo.\n\nHora: ESCRIBE AQUÍ\nLugar: ESCRIBE AQUÍ\n\nEl regalo de hoy es ese momento: tú, yo y las velitas encendidas." },
+    { nombre: "Siete velitas", mensaje: "Prendo esta velita por tu forma de apoyarme en los días pesados.\n\nPrendo esta velita por celebrar conmigo cada logro, por pequeño que sea.\n\nPrendo esta velita por la paz que siento cuando estoy contigo.\n\nPrendo esta velita por tu risa, que me alegra el día.\n\nPrendo esta velita por todos los recuerdos que ya tenemos y que se volvieron mis favoritos.\n\nPrendo esta velita por tu paciencia y tu cariño.\n\nPrendo esta velita por todo lo que vamos a construir juntos." },
+    { nombre: "Mis deseos", mensaje: "Mis deseos para nosotros:\n\n1. Que sigamos cuidándonos y eligiéndonos todos los días.\n2. Que el próximo año tenga más momentos juntos y más risas.\n3. Que sigamos construyendo una vida bonita, paso a paso.\n\nAhora te toca a ti: mientras prendes tu velita, pide tus deseos para nosotros y para ti. Cuando quieras, me los cuentas." },
+    { nombre: "Tus deseos", mensaje: "Escribe aquí tus deseos para nosotros y para ti. Yo los voy a leer.", formulario: { id: "deseos_dia7", placeholder: "Mis deseos son...", boton: "Enviar mis deseos" } }
+  ] },
   8: { titulo: "Día 8", mensaje: "Escribe aquí tu mensaje del día 8", imagen: "", video: "", youtube: "", audio: "" },
   9: { titulo: "Día 9", mensaje: "Escribe aquí tu mensaje del día 9", imagen: "", video: "", youtube: "", audio: "" },
   10: { titulo: "Día 10", mensaje: "Escribe aquí tu mensaje del día 10", imagen: "", video: "", youtube: "", audio: "" },

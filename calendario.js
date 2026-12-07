@@ -88,6 +88,36 @@
     }
     if (x.audio) { var a = el("audio"); a.src = x.audio; a.controls = true; dest.appendChild(a); }
     if (x.mensaje) dest.appendChild(el("p", "mensaje", x.mensaje));
+    if (x.formulario) formularioDe(x.formulario, d, dest);
+  }
+
+  function formularioDe(f, d, dest) {
+    var clave = "adviento-borrador-" + C.anio + "-" + d + "-" + f.id;
+    var ta = el("textarea", "caja-texto"); ta.rows = 6; ta.placeholder = f.placeholder || "Escribe aquí...";
+    try { ta.value = localStorage.getItem(clave) || ""; } catch (e) {}
+    ta.addEventListener("input", function () { try { localStorage.setItem(clave, ta.value); } catch (e) {} });
+    var btn = el("button", "accion", f.boton || "Enviar"), est = el("p", "estado");
+    btn.addEventListener("click", function () {
+      var txt = ta.value.trim();
+      if (!txt) { est.textContent = "Escribe algo primero."; return; }
+      if (!C.web3formsKey) { est.textContent = "Falta configurar la clave en contenido.js"; return; }
+      btn.disabled = true; est.textContent = "Enviando...";
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: C.web3formsKey,
+          subject: f.asunto || ("Calendario de Adviento - día " + d),
+          from_name: "Calendario de Adviento",
+          message: txt
+        })
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j.success) throw new Error("fallo");
+        est.textContent = "Enviado. Gracias 💌"; ta.disabled = true;
+        try { localStorage.removeItem(clave); } catch (e) {}
+      }).catch(function () { btn.disabled = false; est.textContent = "No se pudo enviar. Intenta de nuevo."; });
+    });
+    dest.appendChild(ta); dest.appendChild(btn); dest.appendChild(est);
   }
 
   function pantallaRegalo(d) {
