@@ -8,7 +8,7 @@ window.CONFIG = {
   subtitulo: "Un regalo cada día de diciembre",
   anio: 2026,
   mes: 12,              // 12 = diciembre (31 días)
-  fechaPrueba: "2026-12-08T10:00:00",    // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
+  fechaPrueba: null,    // Para probar: "2026-12-15T10:00:00". Déjalo en null al publicar.
   web3formsKey: "aef3adc7-b222-44df-875f-4f900a95d5b3"  // Clave de Web3Forms (formulario del día 7)
 };
 
